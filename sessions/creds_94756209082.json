@@ -48,7 +48,18 @@
   },
   "registrationId": 64,
   "advSecretKey": "GXqJa5fuZ6KpSn/eNcKKfC4+47dG8j/C8RbulCTM5Y8=",
-  "processedHistoryMessages": [],
+  "processedHistoryMessages": [
+    {
+      "key": {
+        "remoteJid": "197612032549107@lid",
+        "fromMe": true,
+        "id": "A59EFBF49B93330F9B863275971543DC",
+        "participant": "",
+        "addressingMode": "lid"
+      },
+      "messageTimestamp": 1796319722
+    }
+  ],
   "nextPreKeyId": 813,
   "firstUnuploadedPreKeyId": 813,
   "accountSyncCounter": 0,
