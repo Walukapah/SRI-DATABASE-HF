@@ -47,7 +47,7 @@
     "keyId": 1
   },
   "registrationId": 64,
-  "advSecretKey": "6N0hhpGWzKnAca+vqQJ0J0iZFqDiT4yb/cAMf2yx198=",
+  "advSecretKey": "GXqJa5fuZ6KpSn/eNcKKfC4+47dG8j/C8RbulCTM5Y8=",
   "processedHistoryMessages": [],
   "nextPreKeyId": 1,
   "firstUnuploadedPreKeyId": 1,
@@ -55,7 +55,7 @@
   "accountSettings": {
     "unarchiveChats": false
   },
-  "registered": false,
+  "registered": true,
   "pairingCode": "3YFD1S38",
   "me": {
     "id": "94756209082@s.whatsapp.net",
