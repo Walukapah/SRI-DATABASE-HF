@@ -78,6 +78,16 @@
         "addressingMode": "lid"
       },
       "messageTimestamp": 1796319723
+    },
+    {
+      "key": {
+        "remoteJid": "197612032549107@lid",
+        "fromMe": true,
+        "id": "A54C2CE51722DE775F3FEEB98745E10E",
+        "participant": "",
+        "addressingMode": "lid"
+      },
+      "messageTimestamp": 1796319724
     }
   ],
   "nextPreKeyId": 813,
