@@ -49,8 +49,8 @@
   "registrationId": 64,
   "advSecretKey": "GXqJa5fuZ6KpSn/eNcKKfC4+47dG8j/C8RbulCTM5Y8=",
   "processedHistoryMessages": [],
-  "nextPreKeyId": 1,
-  "firstUnuploadedPreKeyId": 1,
+  "nextPreKeyId": 813,
+  "firstUnuploadedPreKeyId": 813,
   "accountSyncCounter": 0,
   "accountSettings": {
     "unarchiveChats": false
